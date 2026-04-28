@@ -1,0 +1,14 @@
+<!ELEMENT todos (todo+)>
+<!ELEMENT todo (id, title, description, completed, priority, dueDate, createdAt)>
+<!ELEMENT id (#PCDATA)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT completed (#PCDATA)>
+<!ELEMENT priority (#PCDATA)>
+<!ELEMENT dueDate (#PCDATA)>
+<!ELEMENT createdAt (#PCDATA)>
+
+<!-- Attribute declarations -->
+<!ATTLIST todo
+    id ID #REQUIRED
+    status (pending|completed|archived) "pending">

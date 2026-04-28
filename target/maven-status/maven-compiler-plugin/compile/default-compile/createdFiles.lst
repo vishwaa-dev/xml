@@ -1,0 +1,14 @@
+com\todolist\controller\DashboardController.class
+com\todolist\repository\TodoItemRepository.class
+com\todolist\entity\TodoItem.class
+com\todolist\entity\TodoItem$Priority.class
+com\todolist\controller\TodoController.class
+com\todolist\service\TodoItemService.class
+com\todolist\controller\AuthController.class
+com\todolist\service\UserService.class
+com\todolist\config\ApplicationConfig.class
+com\todolist\TodoListManagerApplication.class
+com\todolist\util\XMLParser.class
+com\todolist\repository\UserRepository.class
+com\todolist\entity\User.class
+com\todolist\util\TodoXMLConverter.class

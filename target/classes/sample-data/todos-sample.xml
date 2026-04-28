@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<todos>
+    <todo id="1" status="pending">
+        <id>1</id>
+        <title>Complete Project Documentation</title>
+        <description>Write comprehensive documentation for the TodoList Manager application including API endpoints and usage examples.</description>
+        <completed>false</completed>
+        <priority>HIGH</priority>
+        <dueDate>2026-05-15T18:00:00</dueDate>
+        <createdAt>2026-04-28T10:00:00</createdAt>
+    </todo>
+
+    <todo id="2" status="pending">
+        <id>2</id>
+        <title>Setup Production Database</title>
+        <description>Configure MySQL database for production environment and create backup strategy.</description>
+        <completed>false</completed>
+        <priority>HIGH</priority>
+        <dueDate>2026-05-10T18:00:00</dueDate>
+        <createdAt>2026-04-28T10:00:00</createdAt>
+    </todo>
+
+    <todo id="3" status="completed">
+        <id>3</id>
+        <title>Implement User Registration</title>
+        <description>Implement user registration functionality with email validation.</description>
+        <completed>true</completed>
+        <priority>MEDIUM</priority>
+        <dueDate>2026-04-28T17:00:00</dueDate>
+        <createdAt>2026-04-25T10:00:00</createdAt>
+    </todo>
+
+    <todo id="4" status="pending">
+        <id>4</id>
+        <title>Add Email Notifications</title>
+        <description>Implement email notifications for upcoming due dates.</description>
+        <completed>false</completed>
+        <priority>MEDIUM</priority>
+        <createdAt>2026-04-28T10:00:00</createdAt>
+    </todo>
+
+    <todo id="5" status="pending">
+        <id>5</id>
+        <title>Code Review</title>
+        <description>Review and refactor existing codebase for performance improvements.</description>
+        <completed>false</completed>
+        <priority>LOW</priority>
+        <dueDate>2026-05-20T18:00:00</dueDate>
+        <createdAt>2026-04-28T10:00:00</createdAt>
+    </todo>
+</todos>
